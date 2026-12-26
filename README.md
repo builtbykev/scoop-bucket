@@ -19,11 +19,9 @@ scoop update tessera
 ```
 Available Packages
 
-Package     │ Description                                                                       │ Source
-────────────┼───────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────
-tessera     │ Security-first, lightweight Master-Stack, Dwindle & Monocle tiling window manager │ builtbykev/tessera[1]
-
-[1]: builtbykev/tessera https://github.com/builtbykev/tessera
+| Package | Description | Source |
+| :--- | :--- | :--- |
+| `tessera` | Security-first, lightweight Master-Stack, Dwindle & Monocle tiling window manager | [builtbykev/tessera](https://github.com/builtbykev/tessera) |
 
 License
 
