@@ -8,15 +8,15 @@ Add the bucket once:
 
 ```powershell
 scoop bucket add builtbykev https://github.com/builtbykev/scoop-bucket
-
+```
 Install a package:
-
+```powershell
 scoop install tessera
-
+```
 Update:
-
+```powershell
 scoop update tessera
-
+```
 Available Packages
 
 Package     │ Description                                                                       │ Source
